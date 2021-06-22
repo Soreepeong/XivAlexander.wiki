@@ -10,7 +10,7 @@
 * Open opcode editor using `Edit Opcode Configuration`.
 
 ## Step 2
-![Reference image](/Soreepeong/XivAlexander/blob/wiki-resources/how-to-find-opcodes/step-2.png?raw=true)
+![Reference image](/Soreepeong/XivAlexander/blob/wiki-resources/how-to-find-opcodes/step-2.png?raw=true&_=2)
 
 Change all values to `""`, except `Server_IpRange` and `Server_PortRange`.
 
