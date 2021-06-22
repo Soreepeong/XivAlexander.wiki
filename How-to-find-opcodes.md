@@ -12,7 +12,7 @@
 ## Step 2
 ![Reference image](/Soreepeong/XivAlexander/blob/wiki-resources/how-to-find-opcodes/step-2.png?raw=true)
 
-Change all values to `""`.
+Change all values to `""`, except `Server_IpRange` and `Server_PortRange`.
 
 ## Step 3
 Find the values.
