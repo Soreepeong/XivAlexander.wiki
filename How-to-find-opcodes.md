@@ -171,7 +171,7 @@ Find the values.
 		** ** ** **  ** ** ** **  ** ** ** **  ** ** ** **  ** ** ** **  ** ** ** **
 ```
 
-### `S2C_AddActionEffect`
+### `S2C_AddStatusEffect`
 * Use an action that will grant you a buff, like Protect, Bloodbath, Rampart, or Temperance.
 * If HP, MP, and duration in buff list looks correct, then it's probably it.
 * `S2C_AddStatusEffect(0x01e9)` is the correct opcode to refer to.
