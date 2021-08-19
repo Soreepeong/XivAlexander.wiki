@@ -1,0 +1,52 @@
+## High Latency Mitigation
+Reduces the negative effects from playing with high latency (ping).
+
+When you use an action, the client will apply 500ms animation lock, which will prevent you from using next action for a short amount of time. When the server processes the request, it will give your game client instructions about the supposed duration of animation lock (usually 600ms). Ideally, you should be able to use next action 600ms after **the previous action**, but the game client will let you use next action 600ms after **server response**, meaning that you're waiting for `time taken for server response` + `animation lock time`. Ideally, XivAlexander would simply get rid of `time taken for server response` part, but the server will rarely respond immediately even on sub-1ms ping, so you are given choices on how to make `time taken for server response` exclude your ping.
+
+### Mode 1: Subtract Latency
+Subtracts the round trip time measured from ICMP ping (or TCP_INFO_v0 if unavailable) from animation lock information response from the server.
+
+When your ping fluctuates, it might take more than 500ms to receive a response from server, in which case, by game design, you are allowed to use next action regardless. Your client will receive two responses from the server, and only the latter animation lock information will take effect. Mode 2 and 3 will compensate for that by adding up animation lock information received.
+
+### Mode 2: Simulate RTT (75ms)
+Simulates the environment where you would be receiving server response exactly 75ms after you use an action. From testing on sub-1ms connection to server, responses often took somewhere between 50ms and 100ms. Sometimes it takes less or more, but in any case, 75ms is the average.
+
+### Mode 3: Simulate Normalized RTT and Latency
+Same with Mode 2, but will sample `time taken for server response` - `round trip time measured from ICMP ping` values, and use stabilized value in place of 75ms.
+
+## Networking
+### Reduce Packet Delay
+* Disables ACK Delay using SIO_TCP_SET_ACK_FREQUENCY Ioctl.
+  * To prevent frequent ACKs (acknowledgement notification for receiving data) from being sent, this is enabled by default. Your mileage may vary.
+* Enables TCP_NODELAY.
+  * If enabled, Windows will send network data as soon as possible, instead of waiting for acknowledgement response from game servers.
+
+### Take Over Addresses/Ports
+By default, XivAlexander will process network data transferred through specified IP addresses and ports in json files also containing opcode information. You can override those configuration with these options.
+
+### Release All Connections
+Forces XivAlexander to stop processing all connections. XivAlexander will take over connections according to criteria from opcode definition files and the above options as soon as possible.
+
+### Use IPC Type Finder, Log All IPC Messages
+Logs network data transferred to assist you in discovering the opcodes after game update.
+
+### Resource Hash Manipulation (x64 only)
+TODO
+
+### Force Restart Game
+#### Use...
+* DirectX 11: decides whether to run DX9 or DX11 version of the game.
+* XivAlexander: decides whether to load up XivAlexander.
+* Parameter Obfuscation: decides whether to obfuscate the command line argument. Note that this does not provide any additional security.
+* Elevation (Run as Administrator): decides whether to run the game as Administrator.
+
+#### Language
+The game will run as the language selected here. The game will crash on next run if your current client does not support the selected language.
+
+#### Region
+* Japan: screenshot files will be named `ffxiv_YYYYMMDD_HHMMSS_FFF.png` or `.bmp`
+* North America: screenshot files will be named `ffxiv_MMDDYYYY_HHMMSS_FFF.png` or `.bmp`
+* Europe: screenshot files will be named `ffxiv_DDMMYYYY_HHMMSS_FFF.png` or `.bmp`
+
+### Force Exit Game
+Quits current process (the game), without going through normal shutdown procedures. Game servers will consider you still logged on for some time.
