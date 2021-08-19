@@ -14,6 +14,15 @@ Simulates the environment where you would be receiving server response exactly 7
 ### Mode 3: Simulate Normalized RTT and Latency
 Same with Mode 2, but will sample `time taken for server response` - `round trip time measured from ICMP ping` values, and use stabilized value in place of 75ms.
 
+### Prevent Early Firing
+The game will let you use action 1 frame before the frame of expiry of the instructed animation lock from server. You can use this option to compensate for that when calculating the animation lock to apply.
+
+### Use Logging
+Turn on to check whether XivAlexander is working. Turn off when you have confirmed that High Latency Mitigation works, if you're noticing slowdowns due to log recording.
+
+### Preview Mode (Dry Run)
+Log the supposed effect of High Latency Mitigation, but does not actually apply.
+
 ## Networking
 ### Reduce Packet Delay
 * Disables ACK Delay using SIO_TCP_SET_ACK_FREQUENCY Ioctl.
