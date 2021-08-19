@@ -31,7 +31,11 @@ Forces XivAlexander to stop processing all connections. XivAlexander will take o
 Logs network data transferred to assist you in discovering the opcodes after game update.
 
 ### Resource Hash Manipulation (x64 only)
-TODO
+#### Log All Plaintext Before Hash
+Assists you in discovering the original file names for data in sqpack files.
+
+#### Language Override
+Forces the game to load the resources (voice, cutscenes, system texts and messages, and GUI elements) in selected language, despite the language you used to run the game, or selected when you force restarted the game using XivAlexander.
 
 ### Force Restart Game
 #### Use...
