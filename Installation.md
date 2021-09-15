@@ -23,11 +23,22 @@
       ```
    * Note that these paths, if written as relative paths, are relative to the folder where the DLL is, which would be the game installation directory in this case.
 2. Copy `XivAlexander32.dll` as `d3d9.dll` into the game installation directory (where `ffxiv_dx11.exe` is).
-   * If you use Reshade or some other addon and `d3d9.dll` already exists there, refer to the next section.
+   * If you use Reshade or some other addon and `d3d9.dll` already exists there, refer to `Conflicting files` section.
 3. Copy `XivAlexander64.dll` as either `d3d11.dll` or `dxgi.dll` (not both) into the game installation directory.
-   * If you use Reshade or some other addon and both `d3d11.dll` and `dxgi.dll` already exist there, refer to the next section.
+   * If you use Reshade or some other addon and both `d3d11.dll` and `dxgi.dll` already exist there, refer to `Conflicting files` section.
 
-## In case of conflicting files
+## Portable use
+Make `config.xivalexinit.json` into the XivAlexander folder.
+```json
+{
+	"FixedConfigurationFolderPath": ".",
+	"XivAlexFolderPath": "."
+}
+```
+* First entry instructs XivAlexander to look for and save configuration files to the same directory with the DLL files.
+* Second entry doesn't matter, but still, just write it.
+
+## Conflicting files
 There are two methods of solving this problem.
 
 ### 1. Copy as `dinput8.dll`
