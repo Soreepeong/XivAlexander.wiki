@@ -1,1 +1,1 @@
-* For help with the main menu accessible from system notification area (taskbar tray) or from control window, refer to [XivAlexander Help: Main Menu](XivAlexander-Help:-Main-Menu).
+* For help with the main menu accessible from system notification area (taskbar tray) or from control window, refer to [XivAlexander Help: Main Menu](https://github.com/Soreepeong/XivAlexander/wiki/XivAlexander-Help:-Main-Menu).
