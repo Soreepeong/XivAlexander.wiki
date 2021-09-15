@@ -12,5 +12,5 @@
 * This means you can chat in your native language which might not be supported by the game (all languages using characters that isn't used in Japanese, latin-based languages, and Japanese subset of Chinese characters. [`International.WithMinimalHangul.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/International.WithMinimalHangul.json) is provided as an example, which will add support on some subset of Korean characters to the game.
 
 ## 기존 한글 표시 패치 사용중이었을 시
-* 기존의 한글 표시 패치(`dinput8.dll` 교체, `fk.7z`라는 이름으로 배포됨)를 이용하고 있었을 경우, 이 서체 변경 기능을 이용하려면 기존 파일을 삭제해야 합니다. `본고딕`(Source Han Sans K)이 설치되어 있어야 하니, [공식 배포 페이지](https://github.com/adobe-fonts/source-han-sans/releases)에서 `Language Specific OTFs Korean (한국어)` 항목을 받아 설치해 주세요.
+* 기존의 한글 표시 패치(`dinput8.dll` 교체, `fk.7z`라는 이름으로 배포됨)를 이용하고 있었을 경우, 이 서체 변경 기능을 이용하려면 기존 파일을 삭제해야 합니다. 본고딕(Source Han Sans K)이 설치되어 있어야 하니, [공식 배포 페이지](https://github.com/adobe-fonts/source-han-sans/releases)에서 `Language Specific OTFs Korean (한국어)` 항목을 받아 설치해 주세요.
 ![image](https://user-images.githubusercontent.com/3614868/132990865-9a1cc40d-da61-465a-a078-09d664cb4b9c.png)
