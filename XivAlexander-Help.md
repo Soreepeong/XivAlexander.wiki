@@ -1,0 +1,1 @@
+* For help with the main menu accessible from system notification area (taskbar tray) or from control window, refer to [XivAlexander Help/Main Menu].
