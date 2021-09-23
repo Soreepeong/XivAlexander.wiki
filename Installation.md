@@ -27,6 +27,34 @@
 3. Copy `XivAlexander64.dll` as either `d3d11.dll` or `dxgi.dll` (not both) into the game installation directory.
    * If you use Reshade or some other addon and both `d3d11.dll` and `dxgi.dll` already exist there, refer to `Conflicting files` section.
 
+## Uninstall
+There are 3 folders containing XivAlexander related files.
+* You must quit the game first before uninstalling XivAlexander.
+
+### %APPDATA%\XivAlexander
+Example:
+> C:\Users\me\AppData\Roaming\XivAlexander
+This folder contains XivAlexander settings and mod files (if you installed them).
+Remove this folder if you want to start over, or completely uninstall XivAlexander.
+
+### %LOCALAPPDATA%\XivAlexander
+Example:
+> C:\Users\me\AppData\Local\XivAlexander
+This folder contains XivAlexander DLL and EXE files.
+Remove this folder to uninstall XivAlexander.
+
+### Game installation directory
+Example:
+> C:\Program Files (x86)\SquareEnix\FINAL FANTASY XIV - A Realm Reborn\game
+You would have copied XivAlexander32/64.dll to either of the following:
+* d3d11.dll
+* d3d9.dll
+* dxgi.dll
+* dinput8.dll
+
+Delete all of them if you aren't using other addon softwares like Reshade.
+Otherwise, right click on DLL and check Properties to verify whether the DLL is XivAlexander DLL, and if it is, delete the file.
+
 ## Portable use
 Make `config.xivalexinit.json` into the XivAlexander folder.
 ```json
