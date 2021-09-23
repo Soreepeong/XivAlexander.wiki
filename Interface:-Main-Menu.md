@@ -3,6 +3,14 @@ Reduces the negative effects from playing with high latency (ping).
 
 When you use an action, the client will apply 500ms animation lock, which will prevent you from using next action for a short amount of time. When the server processes the request, it will give your game client instructions about the supposed duration of animation lock (usually 600ms). Ideally, you should be able to use next action 600ms after **the previous action**, but the game client will let you use next action 600ms after **server response**, meaning that you're waiting for `time taken for server response` + `animation lock time`. Ideally, XivAlexander would simply get rid of `time taken for server response` part, but the server will rarely respond immediately even on sub-1ms ping, so you are given choices on how to make `time taken for server response` exclude your ping.
 
+### Example
+1. [0.0s] Action A Request
+2. [0.5s] Action B Request
+3. [0.6s] Action A Response (1.0s lock)
+4. [1.1s] Action B Response (1.0s lock)
+* By default, the client will let you input at 2.1s.
+* This addon will force the next input to be accepted at 2.0s.
+
 ### Mode 1: Subtract Latency
 Subtracts the round trip time measured from ICMP ping (or TCP_INFO_v0 if unavailable) from animation lock information response from the server.
 
