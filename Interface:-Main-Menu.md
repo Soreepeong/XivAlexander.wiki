@@ -1,34 +1,34 @@
 ## File
-* Show Control Window: Toggles whether to show the main window. You can also hide the main window by closing the main window but clicking on "No" in the following messagebox.
-* Show Logging Window: Toggles whether to show the logging window. Used for troubleshooting, and for finding opcodes.
-* Unload XivAlexander: Attempts to unload XivAlexander if possible. Will do nothing if it's not possible for whatever reason.
-* Force Exit Game: Quits the game as quickly as possible (quits current process (the game), without going through normal shutdown procedures). Game servers will consider you still logged on for some time.
+* **Show Control Window**: Toggles whether to show the main window. You can also hide the main window by closing the main window but clicking on "No" in the following messagebox.
+* **Show Logging Window**: Toggles whether to show the logging window. Used for troubleshooting, and finding opcodes.
+* **Unload XivAlexander**: Attempts to unload XivAlexander if possible. Will do nothing if it's not possible for whatever reason.
+* **Force Exit Game**: Quits the game as quickly as possible (quits current process (the game), without going through normal shutdown procedures). Game servers will consider you still logged on for some time.
 
 ## Restart
 ### Use...
-* DirectX 11: decides whether to run DX9 or DX11 version of the game.
-* XivAlexander: decides whether to load up XivAlexander.
-* Parameter Obfuscation: decides whether to obfuscate the command line argument. Note that this does not provide any additional security.
-* Elevation (Run as Administrator): decides whether to run the game as Administrator.
+* **DirectX 11**: decides whether to run DX9 or DX11 version of the game.
+* **XivAlexander**: decides whether to load up XivAlexander. You won't be able to turn this off if you [install](https://github.com/Soreepeong/XivAlexander/wiki/Installation) XivAlexander.
+* **Parameter Obfuscation**: decides whether to obfuscate the command line argument. Note that this does not provide any additional security.
+* **Elevation (Run as Administrator)**: decides whether to run the game as Administrator.
 
 ### Language
 The game will run as the language selected here. The game will crash on next run if your current client does not support the selected language.
 
 ### Region
-* Japan: screenshot files will be named `ffxiv_YYYYMMDD_HHMMSS_FFF.png` or `.bmp`. Also, you'll see additional location names in Japanese under gold location indicator texts on location changes.
-* North America: screenshot files will be named `ffxiv_MMDDYYYY_HHMMSS_FFF.png` or `.bmp`
-* Europe: screenshot files will be named `ffxiv_DDMMYYYY_HHMMSS_FFF.png` or `.bmp`
+* **Japan**: screenshot files will be named `ffxiv_YYYYMMDD_HHMMSS_FFF.png` or `.bmp`. Also, you'll see additional location names in Japanese under gold location indicator texts on location changes.
+* **North America**: screenshot files will be named `ffxiv_MMDDYYYY_HHMMSS_FFF.png` or `.bmp`
+* **Europe**: screenshot files will be named `ffxiv_DDMMYYYY_HHMMSS_FFF.png` or `.bmp`
 
 ## Network
 * **Use IPC Type Finder, Log All IPC Message**: Logs network data transferred to assist you in discovering the opcodes after game update.
 * **Log Application Effect Delay**: Helps you figure out how long does an action wait before actually doing anything. For example, it will take 1.8 seconds for Scorch to actually damage the enemy, and this option can help you determine that.
-* Reduce Packet Delay
+* **Reduce Packet Delay**
   * Disables ACK Delay using SIO_TCP_SET_ACK_FREQUENCY Ioctl.
      * To prevent frequent ACKs (acknowledgement notification for receiving data) from being sent, this is enabled by default. Your mileage may vary.
   * Enables TCP_NODELAY.
     * If enabled, Windows will send network data as soon as possible, instead of waiting for acknowledgement response from game servers.
-* Release All Connections: Forces XivAlexander to stop processing all connections. XivAlexander will take over connections according to criteria from opcode definition files and the above options as soon as possible.
-* Troubleshoot Remote Addresses: By default, XivAlexander will process network data transferred through specified IP addresses and ports in json files also containing opcode information. You can override those configuration with these options, if you think the IP ranges specified in JSON files are preventing XivAlexander from taking over the connection.
+* **Release All Connections**: Forces XivAlexander to stop processing all connections. XivAlexander will take over connections according to criteria from opcode definition files and the above options as soon as possible.
+* **Troubleshoot Remote Addresses**: By default, XivAlexander will process network data transferred through specified IP addresses and ports in json files also containing opcode information. You can override those configuration with these options, if you think the IP ranges specified in JSON files are preventing XivAlexander from taking over the connection.
 
 ### High Latency Mitigation
 Reduces the negative effects from playing with high latency (ping).
