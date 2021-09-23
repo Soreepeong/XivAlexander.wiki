@@ -15,7 +15,7 @@
 The game will run as the language selected here. The game will crash on next run if your current client does not support the selected language.
 
 ### Region
-* Japan: screenshot files will be named `ffxiv_YYYYMMDD_HHMMSS_FFF.png` or `.bmp`
+* Japan: screenshot files will be named `ffxiv_YYYYMMDD_HHMMSS_FFF.png` or `.bmp`. Also, you'll see additional location names in Japanese under gold location indicator texts on location changes.
 * North America: screenshot files will be named `ffxiv_MMDDYYYY_HHMMSS_FFF.png` or `.bmp`
 * Europe: screenshot files will be named `ffxiv_DDMMYYYY_HHMMSS_FFF.png` or `.bmp`
 
