@@ -1,6 +1,6 @@
 ## Install
 1. Run included `install.bat`.
-   * Otherwise, you can take the following steps to install it yourself.
+   * Otherwise, you can take the following steps to install it yourself, or for some reason, `install.bat` does not seem to work.
    * `%LOCALAPPDATA%` will usually mean `C:\Users\<windows username>\AppData\Local`.
    * `%APPDATA%` will usually mean `C:\Users\<windows username>\AppData\Roaming`.
    * By default, `<Installation Folder>` is `%LOCALAPPDATA%\XivAlexander`, which usually would be `C:\Users\<windows username>\AppData\Local\XivAlexander`.
