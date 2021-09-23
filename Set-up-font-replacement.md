@@ -1,13 +1,17 @@
 ## Prerequisites
-* You need to have resource override turned on. Click [here](https://github.com/Soreepeong/XivAlexander/wiki/Set-up-resource-override-(apply-mods)) for details.
+* You need to have Modding enabled. Check `Use Modding` in `Modding` menu.
 
 ## Setup
-* Specify path to font preset in `OverrideFontConfig` in runtime configuration file.
+* Specify font preset file in `Modding > Change Font` menu.
+
+## Customizing
+* Take a look at [here](https://github.com/Soreepeong/XivAlexander/tree/main/StaticData/FontConfig) to make your own font configuration. You can use JSON editors supporting schema files with [`fontconfig.schema.json`]
+* You will want to give at least 1 pixel of gap between glyphs, or you might see strange artifacts in game. It is set to 1px by default, so you shouldn't have to touch this configuration.
 
 ## Notes
-* XivAlexander currently will generate font texture files every time the game is turned on. This will be addressed in later release.
 * It will consume as much cpu as possible to generate font files. Also, it will probably use a lot of memory (up to 300MB for texture files)
-* Take a look at [here](https://github.com/Soreepeong/XivAlexander/tree/main/StaticData/FontConfig) to make your own font configuration. You can use JSON editors supporting schema files with [`fontconfig.schema.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/fontconfig.schema.json).
+   * Once generated, it won't have to regenerate until either game updates or you change the configuration.
+(https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/fontconfig.schema.json).
 * You probably don't have `Gulim` or `Gungsuh` fonts installed if you don't have Korean IME on, so try out [`International.ComicSans.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/International.ComicSans.json) instead.
 * This means you can chat in your native language which might not be supported by the game (all languages using characters that isn't used in Japanese, latin-based languages, and Japanese subset of Chinese characters. [`International.WithMinimalHangul.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/International.WithMinimalHangul.json) is provided as an example, which will add support on some subset of Korean characters to the game.
 
