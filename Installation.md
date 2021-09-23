@@ -88,4 +88,4 @@ If both file names are taken by Reshade or some other addon, then rename the oth
 ```
 
 ## Notes
-* Windows accepts both `\` and `/` as path separator character. You can write all `\` as `/`, as it will get rid of the need to escape every backslash.
+* Windows accepts both `\` and `/` as path separator character. You can write all `\` as `/`, as it will get rid of the need to escape every backslash, except the keys of the root level object.
