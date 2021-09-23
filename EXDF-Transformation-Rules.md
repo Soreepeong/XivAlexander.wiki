@@ -2,7 +2,9 @@ This feature lets you change how the texts are displayed in game. Mostly catered
 
 ## Setup
 * Ensure that [modding](https://github.com/Soreepeong/XivAlexander/wiki/Modding) works.
-* Drag a file from `ExcelTransformConfig` folder into XivAlexander control window, or if it doesn't work, use `Modding > EXDF Transformation Rules > Import`. On restart, XivAlexander will generate string tables with your specified adjustments.
+* Drag a file from `ExcelTransformConfig` folder into XivAlexander control window.
+  * Or, if it doesn't work, use `Modding > EXDF Transformation Rules > Import`.
+  * XivAlexander will generate string tables with your specified adjustments on game restart.
 * If the language you want isn't natively supported by your client, add the other region's client's game path into `Additional Game Root Directories` setting. XivAlexander will let the game client of your choice use string resources from another region's client too, including gold texts.
 
 ## Example
