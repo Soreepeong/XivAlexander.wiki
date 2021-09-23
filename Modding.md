@@ -1,13 +1,15 @@
 This method of applying mods will not modify any game data file. XivAlexander will apply an overlay which is only visible to the game process, making the game think that the data files are as how we would like it (mods applied), while leaving the original files untouched.
 
-## Prerequisite
+## Setup
 * You will have to do one of the following to have this feature applied.
    * [Install XivAlexander](Installation).
    * Use XivAlexanderLoader to launch the game.
    * Restart game via XivAlexander menu (`Force Restart`).
+* Check `Enable` in `Modding`.
 
 ## Installing mod files
-* Drag TTMP2 or TTMPL file into XivAlexander main window, or use `Modding > TexTools ModPacks > Import` from XivAlexander control window.
+* Drag TTMP2 or TTMPL file into XivAlexander main window.
+  * Or, use `Modding > TexTools ModPacks > Import` from XivAlexander control window, if above option does not work.
 * If the mod you've installed is configurable, you should be given additional options in `Modding > TexTools ModPacks > (mod name)`.
 
 ## Installing individual mod files manually
