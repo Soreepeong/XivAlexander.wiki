@@ -3,7 +3,7 @@
 * Specify font preset file in `Modding > Change Font` menu.
 
 ## Customizing
-* Take a look at [here](https://github.com/Soreepeong/XivAlexander/tree/main/StaticData/FontConfig) to make your own font configuration. You can use JSON editors supporting schema files with [`fontconfig.schema.json`]
+* Take a look at [here](https://github.com/Soreepeong/XivAlexander/tree/main/StaticData/FontConfig) to make your own font configuration. You can use JSON editors supporting schema files with [`fontconfig.schema.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/fontconfig.schema.json)
 * You will want to give at least 1 pixel of gap between glyphs, or you might see strange artifacts in game. It is set to 1px by default, so you shouldn't have to touch this configuration.
 
 ## Troubleshooting
