@@ -1,6 +1,7 @@
 This feature lets you change how the texts are displayed in game. Mostly catered for players learning languages.
 
 ## Setup
+* Ensure that you have `Modding > Enable` turned on.
 * Drag a file from `FontConfig` folder into XivAlexander control window, or if it doesn't work, use `Modding > EXDF Transformation Rules > Import`. On restart, XivAlexander will generate string tables with your specified adjustments.
 * If the language you want isn't natively supported by your client, add the other region's client's game path into `Additional Game Root Directories` setting. XivAlexander will let the game client of your choice use string resources from another region's client too, including gold texts.
 
@@ -9,5 +10,5 @@ This feature lets you change how the texts are displayed in game. Mostly catered
 * Use `ChineseWithEnglish.json` to make most of non-UI text show up in the form of `Chinese text (English text)` for objects and `Chinese text(newline)English text` for sentences, while retaining Chinese for UI texts.
 
 ## Notes
-You probably will have to set up fonts too, as International client does not support a lot of Chinese characters nor any Korean character. See how to do it [here](https://github.com/Soreepeong/XivAlexander/wiki/Set-up-font-replacement).
+You probably will have to set up **fonts** too, as International client does not support a lot of Chinese characters nor any Korean character. See how to do it [here](https://github.com/Soreepeong/XivAlexander/wiki/Set-up-font-replacement).
 * If you have clients of multiple regions installed, use [`Mix.JpKr.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/Mix.JpKr.json), [`Mix.JpCn.json` (Untested, sorry!)](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/Mix.JpCn.json), or [`Mix.JpKrCn.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/Mix.JpKrCn.json), but make sure you change the game installation path specified in those files.
