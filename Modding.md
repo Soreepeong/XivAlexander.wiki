@@ -10,6 +10,7 @@ This method of applying mods will not modify any game data file. XivAlexander wi
 ## Installing mod files
 * Drag TTMP2 or TTMPL file into XivAlexander main window.
   * Or, use `Modding > TexTools ModPacks > Import` from XivAlexander control window, if above option does not work.
+  * Drag and drop does not work if your game client is running as Administrator, which is the case for Korean client.
 * If the mod you've installed is configurable, you should be given additional options in `Modding > TexTools ModPacks > (mod name)`.
 
 ## Installing individual mod files manually
