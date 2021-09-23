@@ -1,7 +1,5 @@
-## Prerequisites
-* You need to have Modding enabled. Check `Use Modding` in `Modding` menu.
-
 ## Setup
+* Ensure that modding is turned on, by checking `Enable` in `Modding` menu.
 * Specify font preset file in `Modding > Change Font` menu.
 
 ## Customizing
@@ -15,6 +13,11 @@ Currently, nothing will happen visibly when the game launches, if font generatio
 * It will consume as much cpu as possible to generate font files. Also, it will probably use a lot of memory (up to 300MB for texture files)
    * Once generated, it won't have to regenerate until either game updates or you change the configuration.
 (https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/fontconfig.schema.json).
+
+## Notes for Chinese and Korean speakers
+* If you have clients of multiple regions installed, use [`Mix.JpKr.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/Mix.JpKr.json), [`Mix.JpCn.json` (Untested, sorry!)](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/Mix.JpCn.json), or [`Mix.JpKrCn.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/Mix.JpKrCn.json), but make sure you change the game installation path specified in those files, if you are only interested in making Chinese or Korean characters show up in international client, or make Japanese text show up in Chinese and Korean clients.
+
+## Notes on example font preset files
 * You probably don't have `Gulim` or `Gungsuh` fonts installed if you don't have Korean IME on, so try out [`International.ComicSans.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/International.ComicSans.json) instead.
 * This means you can chat in your native language which might not be supported by the game (all languages using characters that isn't used in Japanese, latin-based languages, and Japanese subset of Chinese characters. [`International.WithMinimalHangul.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/International.WithMinimalHangul.json) is provided as an example, which will add support on some subset of Korean characters to the game.
 
