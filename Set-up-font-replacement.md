@@ -1,6 +1,8 @@
 ## Setup
 * Ensure that [modding](https://github.com/Soreepeong/XivAlexander/wiki/Modding) works.
-* Specify font preset file in `Modding > Change Font` menu.
+* Drag a file from FontConfig folder into XivAlexander control window.
+  * Or, if it doesn't work, specify font preset file in `Modding > Change Font` menu.
+  * XivAlexander will generate replacement fonts on game restart, if it does not contain any errors, and all fonts and files required are present.
 
 ## Customizing
 * Take a look at [here](https://github.com/Soreepeong/XivAlexander/tree/main/StaticData/FontConfig) to make your own font configuration. You can use JSON editors supporting schema files with [`fontconfig.schema.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/fontconfig.schema.json)
