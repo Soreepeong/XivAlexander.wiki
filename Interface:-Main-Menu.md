@@ -67,8 +67,8 @@ Anything in this menu may not apply until game restart. You can use **Restart** 
 * **Log All Path Plaintext Before Hash**: Assists you in discovering the original file names for data in sqpack files.
 * **Fallback Language Priority**: When generating merged string tables (EXDF files), and you're merging the game of different version, this option decides which language to use when another language is missing the corresponding entry. Click on a language to bring the language to the top of the list.
 * **Force Display/Audio Language**: Forces the game to load the resources (voice, cutscenes, system texts and messages, and GUI elements) in selected language, despite the language you used to run the game, or selected when you force restarted the game using XivAlexander. XivAlexander will determine if the language selected indeed exists in current configuration (game installation path and additional game root paths), and if it does not exist, it will not change.
-* **Change Font**: (todo)
+* **Change Font**: Lets you change the font used in the game. Refer to [Set up font replacement](https://github.com/Soreepeong/XivAlexander/wiki/Set-up-font-replacement).
 * **Additional Game Root Directories**: (todo)
 * **EXDF(Text) Transformation Rules**: (todo)
-* **TexTools ModPacks**: (todo)
+* **TexTools ModPacks**: Lets you use TexTools ModPacks (*.ttmp2/*.ttmpl) files safely without overwriting any game data files. Refer to [Modding](https://github.com/Soreepeong/XivAlexander/wiki/Modding).
 * **Open Replacement File Directory**: (todo)
