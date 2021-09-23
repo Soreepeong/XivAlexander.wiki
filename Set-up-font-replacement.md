@@ -17,6 +17,7 @@ Currently, nothing will happen visibly when the game launches, if font generatio
 
 ## Notes for Chinese(中国語) and Korean(한국어) speakers
 * If you have clients of multiple regions installed, use [`Mix.JpKr.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/Mix.JpKr.json), [`Mix.JpCn.json` (Untested, sorry!)](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/Mix.JpCn.json), or [`Mix.JpKrCn.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/Mix.JpKrCn.json), but make sure you change the game installation path specified in those files, if you are only interested in making Chinese or Korean characters show up in international client, or make Japanese text show up in Chinese and Korean clients.
+* Download `Language Specific OTFs Korean (한국어)` and `Language Specific OTFs Simplified Chinese (简体中文)` from [Source Han Sans GitHub release page](https://github.com/adobe-fonts/source-han-sans/releases), otherwise above files will **not work**.
 
 ## Notes on example font preset files
 * You probably don't have `Gulim` or `Gungsuh` fonts installed if you don't have Korean IME on, so try out [`International.ComicSans.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/International.ComicSans.json) instead.
