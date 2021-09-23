@@ -11,6 +11,8 @@ This method of applying mods will not modify any game data file. XivAlexander wi
 * If the mod you've installed is configurable, you should be given additional options in `Modding > TexTools ModPacks > (mod name)`.
 
 ## Installing individual mod files manually
+You probably won't have to do this, but if you want to change the order of mods loaded, you can change the names of the folders that contain TTMPL.mpl and TTMPD.mpd files.
+
 * XivAlexander will look for files to override in:
    * If `UseDefaultTexToolsModPackSearchDirectory` is `true`:
       * `<Installation Folder>\TexToolsMods` for TTMPL/D files
