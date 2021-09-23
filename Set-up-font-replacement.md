@@ -1,5 +1,5 @@
 ## Setup
-* Ensure that modding is turned on, by checking `Enable` in `Modding` menu.
+* Ensure that [modding](https://github.com/Soreepeong/XivAlexander/wiki/Modding) works.
 * Specify font preset file in `Modding > Change Font` menu.
 
 ## Customizing
