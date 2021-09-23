@@ -5,9 +5,12 @@ This method of applying mods will not modify any game data file. XivAlexander wi
    * [Install XivAlexander](Installation).
    * Use XivAlexanderLoader to launch the game.
    * Restart game via XivAlexander menu (`Force Restart`).
-* You will have to turn `UseResourceOverriding` to `true` in `config.runtime.json` to use this feature.
 
-## Installing individual mod files
+## Installing mod files
+* Drag TTMP2 or TTMPL file into XivAlexander main window, or use `Modding > TexTools ModPacks > Import` from XivAlexander control window.
+* If the mod you've installed is configurable, you should be given additional options in `Modding > TexTools ModPacks > (mod name)`.
+
+## Installing individual mod files manually
 * XivAlexander will look for files to override in:
    * If `UseDefaultTexToolsModPackSearchDirectory` is `true`:
       * `<Installation Folder>\TexToolsMods` for TTMPL/D files
@@ -27,7 +30,7 @@ This method of applying mods will not modify any game data file. XivAlexander wi
    * `%APPDATA%\XivAlexander\TexToolsMods\00002 - Second ModPack to Load\TTMPL.mpl`
    * and so on.
 
-## Per mod entry configuration
+### Per mod entry configuration
 * Make `disable` file in TTMPL/D folder to make XivAlexander ignore that entry.
 * To use TTMPL/D files with installation wizard (`ModPackPages`), make `choices.json` in the folder with `TTMPL.mpl`. File looks like the following:
    ```json
