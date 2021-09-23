@@ -8,6 +8,9 @@
 * Take a look at [here](https://github.com/Soreepeong/XivAlexander/tree/main/StaticData/FontConfig) to make your own font configuration. You can use JSON editors supporting schema files with [`fontconfig.schema.json`]
 * You will want to give at least 1 pixel of gap between glyphs, or you might see strange artifacts in game. It is set to 1px by default, so you shouldn't have to touch this configuration.
 
+## Troubleshooting
+Currently, nothing will happen visibly when the game launches, if font generation failed. Instead, it will leave logs into the logging window. The logs currently aren't very helpful, but if you see JSON related messages, try to validate against the provided `fontconfig.schema.json`. Also, make sure you have the fonts specified in the font preset file installed (Source Han Sans K and Source Han Sans SC for provided examples), and did change game installation paths in the font preset files.
+
 ## Notes
 * It will consume as much cpu as possible to generate font files. Also, it will probably use a lot of memory (up to 300MB for texture files)
    * Once generated, it won't have to regenerate until either game updates or you change the configuration.
