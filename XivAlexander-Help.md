@@ -3,7 +3,7 @@
 * For help with the main menu accessible from the control window, refer to **[Interface: Main Menu](https://github.com/Soreepeong/XivAlexander/wiki/Interface:-Main-Menu)**.
 
 ## High Latency Mitigation
-* If the game has just updated, and high latency mitigation does not work, **[find opcodes.](https://github.com/Soreepeong/XivAlexander/wiki/How-to-find-opcodes)**.
+* If the game has just updated, and high latency mitigation does not work, **[find opcodes](https://github.com/Soreepeong/XivAlexander/wiki/How-to-find-opcodes)**.
   * This add-on will break whenever ACT FFXIV Plugin breaks.
 
 ## Modding
