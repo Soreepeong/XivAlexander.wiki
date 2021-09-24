@@ -18,7 +18,7 @@ Currently, nothing will happen visibly when the game launches, if font generatio
 * By default, font texture files are in 1024x1024 (ARGB4444). The game will accept up to 4096x4096 (ARGB8888), which gives you up to quadruple the space to place glyph bitmaps, in higher quality. Note that this will make the game use much more GPU memory (up to 8x)
 * Do **NOT** redistributed the generated TTMPL/D files from this feature. You probably do not have license to redistribute the fonts used.
 
-## Notes for Chinese(中国語) and Korean(한국어) speakers
+## Notes for Chinese(中文) and Korean(한국어) speakers
 * If you have clients of multiple regions installed, use [`Mix.JpKr.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/Mix.JpKr.json), [`Mix.JpCn.json` (Untested, sorry!)](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/Mix.JpCn.json), or [`Mix.JpKrCn.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/Mix.JpKrCn.json), but make sure you change the game installation path specified in those files, if you are only interested in making Chinese or Korean characters show up in international client, or make Japanese text show up in Chinese and Korean clients.
 * Download `Language Specific OTFs Korean (한국어)` and `Language Specific OTFs Simplified Chinese (简体中文)` from [Source Han Sans GitHub release page](https://github.com/adobe-fonts/source-han-sans/releases), otherwise above files will **not work**.
 
