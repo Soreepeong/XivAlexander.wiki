@@ -8,7 +8,7 @@ This method of applying mods will not modify any game data file. XivAlexander wi
 * Check `Enable` in `Modding`.
 
 ## Installing mod files
-* Drag TTMP2 or TTMPL file into XivAlexander main window. You can either drag from explorer, or any kind of sane file archiving program.
+* Drag TTMP2 or TTMPL file into XivAlexander main window. You can either drag from explorer, or from any kind of sane file archiving program.
   * ![Drag and drop](https://github.com/Soreepeong/XivAlexander/blob/wiki-resources/modding/drag-and-drop.png?raw=true)
   * Or, use `Modding > TexTools ModPacks > Import` from XivAlexander control window, if above option does not work.
 * If the mod you've installed is configurable, you should be given additional options in `Modding > TexTools ModPacks > (mod name)`.
