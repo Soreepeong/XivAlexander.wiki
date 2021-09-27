@@ -13,6 +13,8 @@ This method of applying mods will not modify any game data file. XivAlexander wi
   * Or, use `Modding > TexTools ModPacks > Import` from XivAlexander control window, if above option does not work.
 * If the mod you've installed is configurable, you should be given additional options in `Modding > TexTools ModPacks > (mod name)`.
   * ![Configure TexTools ModPacks with configuration steps](https://user-images.githubusercontent.com/3614868/134066429-67f7d590-6ab3-4f82-a9d9-33321ff3ff53.png)
+* You will probably have to restart game after installing mods.
+  * I recommend that you install all the mods that you *might* use, disable all of them, restart, and then pick the ones that you are going to use.
 
 ## Installing individual mod files manually
 You probably won't have to do this, but if you want to change the order of mods loaded, you can change the names of the folders that contain TTMPL.mpl and TTMPD.mpd files.
