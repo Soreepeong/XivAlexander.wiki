@@ -1,4 +1,7 @@
-## Install
+## Automatic Installation
+Run either one of `XivAlexanderLoader32.exe` or `XivAlexanderLoader64.exe`, pick the installation, or pick "not listed above", and click on "Install XivAlexander". It should just work.
+
+## Manual Installation
 1. Run included `install.bat`.
    * Otherwise, you can take the following steps to install it yourself, or for some reason, `install.bat` does not seem to work.
    * `%LOCALAPPDATA%` will usually mean `C:\Users\<windows username>\AppData\Local`.
