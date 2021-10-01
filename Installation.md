@@ -1,6 +1,8 @@
 ## Automatic Installation
 Run either one of `XivAlexanderLoader32.exe` or `XivAlexanderLoader64.exe`, pick the installation, or pick "not listed above", and click on "Install XivAlexander". It should just work.
 
+![image](https://user-images.githubusercontent.com/3614868/135657232-0e5e0c72-de25-4227-b877-e044bb000eef.png)
+
 ## Manual Installation
 1. Run included `install.bat`.
    * Otherwise, you can take the following steps to install it yourself, or for some reason, `install.bat` does not seem to work.
