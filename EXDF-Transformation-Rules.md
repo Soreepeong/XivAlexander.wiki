@@ -1,4 +1,4 @@
-* [한국어로 보기 (Read this page in Korean)](https://github.com/Soreepeong/XivAlexander/Wiki/EXDF-변환-규칙)
+* [한국어로 보기 (Read this page in Korean)](https://github.com/Soreepeong/XivAlexander/wiki/EXDF-변환-규칙)
 
 This feature lets you change how the texts are displayed in game. Mostly catered for players learning languages.
 
