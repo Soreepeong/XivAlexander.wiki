@@ -73,5 +73,5 @@ Anything in this menu may not apply until game restart. You can use **Restart** 
   * Make sure you add the folder with `ffxiv_dx11.exe` in it.
 * **EXDF(Text) Transformation Rules**: Lets you change how the in-game texts are displayed. Refer to [EXDF Transformation Rules](https://github.com/Soreepeong/XivAlexander/wiki/EXDF-Transformation-Rules).
 * **Upgrade Music Quality**: Lets you enjoy the game with background musics in higher quality. Refer to [Upgrade Music Quality](https://github.com/Soreepeong/XivAlexander/wiki/Upgrade-Music-Quality).
-* **TexTools ModPacks**: Lets you use TexTools ModPacks (*.ttmp2/*.ttmpl) files safely without overwriting any game data files. Refer to [Modding](https://github.com/Soreepeong/XivAlexander/wiki/Modding).
+* **TexTools ModPacks**: Lets you use TexTools ModPacks (\*.ttmp2/\*.ttmpl) files safely without overwriting any game data files. Refer to [Modding](https://github.com/Soreepeong/XivAlexander/wiki/Modding).
 * **Open Replacement File Directory**: Makes files plainly on filesystem appear to be inside game data file. Might be useful for testing new work in progress mods.
