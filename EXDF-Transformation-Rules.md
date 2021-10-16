@@ -5,7 +5,7 @@ This feature lets you change how the texts are displayed in game. Mostly catered
 * Drag a file from `ExcelTransformConfig` folder into XivAlexander control window.
   * Or, if it doesn't work, use `Modding > EXDF Transformation Rules > Import`.
   * XivAlexander will generate string tables with your specified adjustments on game restart.
-* If the language you want isn't natively supported by your client, add the other region's client's game path into `Additional Game Root Directories` setting. XivAlexander will let the game client of your choice use string resources from another region's client too, including gold texts.
+* If the language you want isn't natively supported by your client, add the other region's client's game path into `Additional Game Root Directories` setting. XivAlexander will let the game client of your choice use resources from another region's client too, including gold texts and voices.
 
 ## Example
 * Use `EnglishWithJapanese_SayQuestJapanese.json` to make most of non-UI text show up in the form of `English text (Japanese text)` for objects and `English text(newline)Japanese text` for sentences, while retaining English for UI texts. For quests requiring you to chat in `/say` channel, you will be required to type the prompted text in Japanese.
