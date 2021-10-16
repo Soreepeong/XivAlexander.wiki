@@ -1,7 +1,7 @@
 * [Read this page in English (영어로 보기)](https://github.com/Soreepeong/XivAlexander/wiki/XivAlexander-Help)
 
 ## 일반
-* 설치 및 제거는 **[설치 (영어)](https://github.com/Soreepeong/XivAlexander/wiki/Install)** 항목을 참조하세요.
+* 설치 및 제거는 **[설치 및 실행](https://github.com/Soreepeong/XivAlexander/wiki/설치-및-실행)** 항목을 참조하세요.
 * 메인 창 (제어 창)에서 접근 가능한 메인 메뉴에 대해서는 **[인터페이스: 메인 메뉴 (영어)](https://github.com/Soreepeong/XivAlexander/wiki/Interface:-Main-Menu)** 항목을 참조하세요.
   * 메인 창을 닫았을 경우에는 작업 표시줄의 오른쪽 끝에서 톱니바퀴 아이콘을 우클릭하거나 더블클릭하면 열 수 있습니다.
 
