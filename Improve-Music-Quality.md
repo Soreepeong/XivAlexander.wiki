@@ -31,7 +31,7 @@
     * Track names in English (`Prelude - Rebirth` to `Calamity Unbound`)
     * Track names in Japanese (`プレリュード　～再誕の煌めき～` to `試練を超える力`)
 * Click `Modding > Upgrade Music Quality > Generate Music Files` to actually encode the music files into the format the game can use.
-  * Without the exception of `In the Arms of Althyk` (the music played on game exit/logout from inn) which is encoded in 16-bit lossless PCM format, all musics are encoded as 16-bit OGG vorbis files (maximum quality).
+  * With the exception of `In the Arms of Althyk` (the music played on game exit/logout from inn) which is encoded in 16-bit lossless PCM format, all musics are encoded as 16-bit OGG vorbis files (maximum quality).
   * This will use a lot of CPU and may take a while. It will slow your computer down until encoding finishes, so don't try to play the game while encoding is in progress.
 
 ## Notes
