@@ -13,6 +13,7 @@
 * For modding, refer to **[Modding](https://github.com/Soreepeong/XivAlexander/wiki/Modding)**.
 * To change how texts are displayed, refer to **[EXDF Transformation Rules](https://github.com/Soreepeong/XivAlexander/wiki/EXDF-Transformation-Rules)**.
 * To customize game fonts, refer to **[Set up font replacement](https://github.com/Soreepeong/XivAlexander/wiki/Set-up-font-replacement)**.
+* To listen to the musics in higher quality when you're playing the game, refer to **[Improve Music Quality](https://github.com/Soreepeong/XivAlexander/wiki/Improve-Music-Quality)**.
 
 ## Miscellaneous
 * **As it uses DLL injection, your anti-virus software might flag this add-on.**
