@@ -11,7 +11,7 @@
 
 ## 예시
 * `EnglishWithJapanese_SayQuestJapanese.json`를 이용하면 웬만한 물체 이름은 `English Name (日本語名)` 꼴로, 대사나 메시지 등은 `English text(엔터)日本語テキスト` 꼴로 볼 수 있습니다. `/말하기`(`/say`)를 통해 퀘스트를 진행해야 하는 경우에는, 일본어로 입력해야 퀘스트가 진행되게 됩니다. 예를 들어, [Pride-and-Seek](https://ffxiv.gamerescape.com/wiki/Pride-and-Seek) 퀘스트에서는 `Beaver` 대신 `ビーバー`를 입력해야 합니다.
-* `KoreanWithEnglish_SayQuestEnglish.json`를 이용하면 웬만한 물체 이름은 `한국어 이름 (English Name)` 꼴로, 대사나 메시지 등은 `한국어 텍스트(엔터)English Text` 꼴로 볼 수 있습니다. `/말하기`(`/say`)를 통해 퀘스트를 진행해야 하는 경우에는, 일본어로 입력해야 퀘스트가 진행되게 됩니다. 예를 들어, 이크살 야만족 퀘스트 **하늘 높이**([GamerEscape](https://ffxiv.gamerescape.com/wiki/One_Ixal%27s_Buzzard), [인벤](https://ff14.inven.co.kr/dataninfo/quest/detail.php?code=67043)) 퀘스트에서는 `하늘 높이!` 대신 `High as Honor`를 입력해야 합니다.
+* `KoreanWithEnglish_SayQuestEnglish.json`를 이용하면 웬만한 물체 이름은 `한국어 이름 (English Name)` 꼴로, 대사나 메시지 등은 `한국어 텍스트(엔터)English Text` 꼴로 볼 수 있습니다. `/말하기`(`/say`)를 통해 퀘스트를 진행해야 하는 경우에는, 영어로 입력해야 퀘스트가 진행되게 됩니다. 예를 들어, 이크살 야만족 퀘스트 **하늘 높이**([GamerEscape](https://ffxiv.gamerescape.com/wiki/One_Ixal%27s_Buzzard), [인벤](https://ff14.inven.co.kr/dataninfo/quest/detail.php?code=67043)) 퀘스트에서는 `하늘 높이!` 대신 `High as Honor`를 입력해야 합니다.
 
 ## 유의사항
 * 이 기능을 사용하면 [Advanced Combat Tracker용 FFXIV 플러그인 (파판 딜미터기)](https://github.com/ravahn/FFXIV_ACT_Plugin)가 카벙클/에기/요정 등의 이름이 일반적인 `요정 에오스 (사용자이름)` 대신 `요정 에오스 (Eos) (사용자이름)` 꼴로 다르게 표시되기 때문에 딜량 및 힐량을 사용자 캐릭터에 통합하지 않습니다.
