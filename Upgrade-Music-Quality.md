@@ -36,4 +36,4 @@
 
 ## Notes
 * Do **NOT** redistribute the generated `scd` files from this feature. It is in violation of copyright laws completely equally with sharing music files online.
-* You can check out the encoded files using [vgmstream](https://github.com/vgmstream/vgmstream).
+* You can check out the encoded `.scd` files using [vgmstream](https://github.com/vgmstream/vgmstream).
