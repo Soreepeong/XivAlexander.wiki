@@ -32,25 +32,23 @@ Run either one of `XivAlexanderLoader32.exe` or `XivAlexanderLoader64.exe`, pick
 
 ## Uninstall
 There are 3 folders containing XivAlexander related files.
+
 * You must quit the game first before uninstalling XivAlexander.
 
-### %APPDATA%\XivAlexander
-Example:
-> C:\Users\me\AppData\Roaming\XivAlexander
+### Configuration folder: `%APPDATA%\XivAlexander`
+* Example: `C:\Users\me\AppData\Roaming\XivAlexander`
 
 This folder contains XivAlexander settings and mod files (if you installed them).
 Remove this folder if you want to start over, or completely uninstall XivAlexander.
 
-### %LOCALAPPDATA%\XivAlexander
-Example:
-> C:\Users\me\AppData\Local\XivAlexander
+### Program files folder: `%LOCALAPPDATA%\XivAlexander`
 
+* Example: `C:\Users\me\AppData\Local\XivAlexander`
 This folder contains XivAlexander DLL and EXE files.
 Remove this folder to uninstall XivAlexander.
 
 ### Game installation directory
-Example:
-> C:\Program Files (x86)\SquareEnix\FINAL FANTASY XIV - A Realm Reborn\game
+* Example: `C:\Program Files (x86)\SquareEnix\FINAL FANTASY XIV - A Realm Reborn\game`
 
 You would have copied XivAlexander32/64.dll to either of the following:
 * d3d11.dll
