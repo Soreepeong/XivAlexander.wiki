@@ -1,6 +1,7 @@
 ## General
 * Refer to **[Installation](https://github.com/Soreepeong/XivAlexander/wiki/Installation)** on guide on how to install and uninstall.
-* For help with the main menu accessible from the control window, refer to **[Interface: Main Menu](https://github.com/Soreepeong/XivAlexander/wiki/Interface:-Main-Menu)**.
+* For help with the main menu accessible from the main window (control window), refer to **[Interface: Main Menu](https://github.com/Soreepeong/XivAlexander/wiki/Interface:-Main-Menu)**.
+  * If you closed the control window, find a gear icon at the notification icons area in your task bar's rightmost side.
 
 ## High Latency Mitigation
 * If the game has just updated, and high latency mitigation does not work, **[find opcodes](https://github.com/Soreepeong/XivAlexander/wiki/How-to-find-opcodes)**.
