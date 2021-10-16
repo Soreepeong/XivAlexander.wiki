@@ -1,9 +1,18 @@
 * [한국어로 보기 (Read this page in Korean)](https://github.com/Soreepeong/XivAlexander/wiki/설치-및-실행)
 
 ## Automatic Installation
-Run either one of `XivAlexanderLoader32.exe` or `XivAlexanderLoader64.exe`, pick the installation, or pick "not listed above", and click on "Install XivAlexander as d3d9 and d3d11". It should just work; if it doesn't, try using "Install XivAlexander as dinput8.dll for DirectX 11 version", or "DirectX 9" if you're using DirectX 9 version.
+1. Run either one of `XivAlexanderLoader32.exe` or `XivAlexanderLoader64.exe`.
+2. Pick a game installation.
+    * Pick "not listed above" if your game installation is not detected.
+3. Click on `Install XivAlexander as d3d9 and d3d11`.
+    * It should just work; if it doesn't, try using `Install XivAlexander as dinput8.dll for DirectX 11 version`, or `DirectX 9` if you're using DirectX 9 version.
 
-![image](https://user-images.githubusercontent.com/3614868/136579333-f8a101ee-1475-4c59-91fa-9010b0711b9c.png)
+![Install window](https://github.com/Soreepeong/XivAlexander/blob/wiki-resources/installation/loader-install.png?raw=true)
+
+## Load once
+1. Click on `Load once...` in install window.
+2. Pick the game process that you want to use XivAlexander with.
+![Load once window](https://github.com/Soreepeong/XivAlexander/blob/wiki-resources/installation/loader-loadonce.png?raw=true)
 
 ## Manual Installation
 1. `%LOCALAPPDATA%` will usually mean `C:\Users\<windows username>\AppData\Local`.
