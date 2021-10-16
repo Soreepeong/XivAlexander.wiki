@@ -26,8 +26,8 @@
 * In the bottom section of `Modding > Upgrade Music Quality`, specify directories containing respective media files.
   * For example, for A Realm Reborn, click on `Modding > Upgrade Music Quality > A Realm Reborn > Add Directories`, and pick the directories containing files copied from A Realm Reborn Original Soundtrack blu-ray discs.
   * The file names can contain any of the following:
-    * Original M2TS file names (`00000` ~ `00118`)
-    * MP3 file names (`ARR_FFXIV_001` ~ `ARR_FFXIV_119`)
+    * Original M2TS file names (`00000` to `00118`)
+    * MP3 file names (`ARR_FFXIV_001` to `ARR_FFXIV_119`)
     * Track names in English (`Prelude - Rebirth` to `Calamity Unbound`)
     * Track names in Japanese (`プレリュード　～再誕の煌めき～` to `試練を超える力`)
 * Click `Modding > Upgrade Music Quality > Generate Music Files` to actually encode the music files into the format the game can use.
