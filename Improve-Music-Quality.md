@@ -17,6 +17,7 @@
   * Click on Windows logo (the big blue button with 4 squares), and pick any of the items in the list. Both `gyan.dev` or `BtbN` works fine.
   * Download `ffmpeg-git-full.7z` or `ffmpeg-N-......-win64-gpl.zip`.
   * Extract `ffmpeg.exe` and `ffprobe.exe` into XivAlexander installation directory at `%LOCALAPPDATA%\XivAlexander`. If you're using it without installation, you can extract those files into where `XivAlexander32/64.dll` are.
+  * XivAlexander will confirm that FFmpeg is indeed installed when it needs to, and ask you to install it if FFmpeg is not found.
 
 ## Setup
 * Turn on `Modding > Enable`. For more information, refer to [modding](https://github.com/Soreepeong/XivAlexander/wiki/Modding).
