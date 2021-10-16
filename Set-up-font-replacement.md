@@ -15,7 +15,7 @@
 * It will consume as much CPU as possible to generate font files. Also, it will probably use a lot of memory (up to 300MB for texture files)
    * Once generated, it won't have to regenerate until either game updates or you change the configuration.
 * By default, font texture files are in 1024x1024 (ARGB4444). The game will accept up to 4096x4096 (ARGB8888), which gives you up to 16x the space to place glyph bitmaps, in higher quality. Note that this will make the game use much more GPU memory (up to 32x)
-* Do **NOT** redistributed the generated TTMPL/D files from this feature. You probably do not have license to redistribute the fonts used.
+* Do **NOT** redistribute the generated TTMPL/D files from this feature. You probably do not have license to redistribute the fonts used.
 
 ## Notes on example font preset files
 * You probably don't have `Gulim` or `Gungsuh` fonts installed if you don't have Korean IME on, so try out [`ComicSans.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/ComicSans.json) instead.
