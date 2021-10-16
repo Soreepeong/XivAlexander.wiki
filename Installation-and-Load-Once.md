@@ -1,3 +1,5 @@
+* [한국어로 보기 (Read this page in Korean)](https://github.com/Soreepeong/XivAlexander/wiki/설치-및-실행)
+
 ## Automatic Installation
 Run either one of `XivAlexanderLoader32.exe` or `XivAlexanderLoader64.exe`, pick the installation, or pick "not listed above", and click on "Install XivAlexander as d3d9 and d3d11". It should just work; if it doesn't, try using "Install XivAlexander as dinput8.dll for DirectX 11 version", or "DirectX 9" if you're using DirectX 9 version.
 
