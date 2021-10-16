@@ -1,7 +1,7 @@
 * [한국어로 보기 (Read this page in Korean)](https://github.com/Soreepeong/XivAlexander/wiki/XivAlexander-도움말)
 
 ## General
-* Refer to **[Installation](https://github.com/Soreepeong/XivAlexander/wiki/Installation)** on guide on how to install and uninstall.
+* Refer to **[Installation and Load Once](https://github.com/Soreepeong/XivAlexander/wiki/Installation-and-Load-Once)** on guide on how to install and uninstall.
 * For help with the main menu accessible from the main window (control window), refer to **[Interface: Main Menu](https://github.com/Soreepeong/XivAlexander/wiki/Interface:-Main-Menu)**.
   * If you closed the control window, find a gear icon at the notification icons area in your task bar's rightmost side.
 
