@@ -13,5 +13,6 @@ This feature lets you change how the texts are displayed in game. Mostly catered
 
 ## Notes
 * [FFXIV plugin for Advanced Combat Tracker](https://github.com/ravahn/FFXIV_ACT_Plugin) will stop combining actions done by pets(Carbuncles, Egis, and Faeries), because their names will show up in the form of `Eos (フェアリー・エオス) (Firstname Lastname)` instead of just `Eos (Firstname Lastname)`.
+* [FFLogs](https://www.fflogs.com/) may reject your battle logs, for the same reason above. Edit the log files, and remove all the extra languages, using Replace All feature in text editors. For example, replace `Eos (フェアリー・エオス)` to `Eos`, and `Selene (フェアリー・セレネ)` to `Selene`.
 * You probably will have to set up **fonts** too, as International client does not support a lot of Chinese characters nor any Korean character. See how to do it [here](https://github.com/Soreepeong/XivAlexander/wiki/Set-up-font-replacement).
   * If you have clients of multiple regions installed, use [`Mix.JpKr.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/Mix.JpKr.json), [`Mix.JpCn.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/Mix.JpCn.json), or [`Mix.JpKrCn.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/Mix.JpKrCn.json).
