@@ -4,32 +4,30 @@ Run either one of `XivAlexanderLoader32.exe` or `XivAlexanderLoader64.exe`, pick
 ![image](https://user-images.githubusercontent.com/3614868/136579333-f8a101ee-1475-4c59-91fa-9010b0711b9c.png)
 
 ## Manual Installation
-1. Run included `install.bat`.
-   * Otherwise, you can take the following steps to install it yourself, or for some reason, `install.bat` does not seem to work.
-   * `%LOCALAPPDATA%` will usually mean `C:\Users\<windows username>\AppData\Local`.
-   * `%APPDATA%` will usually mean `C:\Users\<windows username>\AppData\Roaming`.
-   * By default, `<Installation Folder>` is `%LOCALAPPDATA%\XivAlexander`, which usually would be `C:\Users\<windows username>\AppData\Local\XivAlexander`.
-   * By default, `<Configuration Folder>` is `%APPDATA%\XivAlexander`, which usually would be `C:\Users\<windows username>\AppData\Roaming\XivAlexander`.
-      1. Copy `XivAlexander32.dll`, `XivAlexander64.dll`, `XivAlexanderLoader32.exe`, and `XivAlexanderLoader64.exe` into `<Installation Folder>`.
-      2. Copy all `.json` files (especially `game.[country].json`) into `<Configuration Folder>`.
-   * If you want to change installation or configuration folder path, make `config.xivalexinit.json` into the game installation directory, and write the following, and modify the paths accordingly:
-      ```json
-      {
-      	"FixedConfigurationFolderPath": "<Configuration Folder>",
-      	"XivAlexFolderPath": "<Installation Folder>"
-      }
-      ```
-      Example:
-      ```json
-      {
-      	"FixedConfigurationFolderPath": "%APPDATA%\\XivAlexander",
-      	"XivAlexFolderPath": "%LOCALAPPDATA%\\XivAlexander"
-      }
-      ```
-   * Note that these paths, if written as relative paths, are relative to the folder where the DLL is, which would be the game installation directory in this case.
-2. Copy `XivAlexander32.dll` as `d3d9.dll` into the game installation directory (where `ffxiv_dx11.exe` is).
+1. `%LOCALAPPDATA%` will usually mean `C:\Users\<windows username>\AppData\Local`.
+1. `%APPDATA%` will usually mean `C:\Users\<windows username>\AppData\Roaming`.
+1. By default, `<Installation Folder>` is `%LOCALAPPDATA%\XivAlexander`, which usually would be `C:\Users\<windows username>\AppData\Local\XivAlexander`.
+1. By default, `<Configuration Folder>` is `%APPDATA%\XivAlexander`, which usually would be `C:\Users\<windows username>\AppData\Roaming\XivAlexander`.
+  1. Copy `XivAlexander32.dll`, `XivAlexander64.dll`, `XivAlexanderLoader32.exe`, and `XivAlexanderLoader64.exe` into `<Installation Folder>`.
+  2. Copy all `.json` files (especially `game.[country].json`) into `<Configuration Folder>`.
+1. If you want to change installation or configuration folder path, make `config.xivalexinit.json` into the game installation directory, and write the following, and modify the paths accordingly:
+    ```json
+    {
+      "FixedConfigurationFolderPath": "<Configuration Folder>",
+      "XivAlexFolderPath": "<Installation Folder>"
+    }
+    ```
+    Example (also the default):
+    ```json
+    {
+      "FixedConfigurationFolderPath": "%APPDATA%\\XivAlexander",
+      "XivAlexFolderPath": "%LOCALAPPDATA%\\XivAlexander"
+    }
+    ```
+1. Note that these paths, if written as relative paths, are relative to the folder where the DLL is, which would be the game installation directory in this case.
+1. Copy `XivAlexander32.dll` as `d3d9.dll` into the game installation directory (where `ffxiv_dx11.exe` is).
    * If you use Reshade or some other addon and `d3d9.dll` already exists there, refer to `Conflicting files` section.
-3. Copy `XivAlexander64.dll` as either `d3d11.dll` or `dxgi.dll` (not both) into the game installation directory.
+1. Copy `XivAlexander64.dll` as either `d3d11.dll` or `dxgi.dll` (not both) into the game installation directory.
    * If you use Reshade or some other addon and both `d3d11.dll` and `dxgi.dll` already exist there, refer to `Conflicting files` section.
 
 ## Uninstall
