@@ -19,5 +19,5 @@
 * Do **NOT** redistributed the generated TTMPL/D files from this feature. You probably do not have license to redistribute the fonts used.
 
 ## Notes on example font preset files
-* You probably don't have `Gulim` or `Gungsuh` fonts installed if you don't have Korean IME on, so try out [`International.ComicSans.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/International.ComicSans.json) instead.
+* You probably don't have `Gulim` or `Gungsuh` fonts installed if you don't have Korean IME on, so try out [`ComicSans.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/ComicSans.json) instead.
 * This means you can chat in your native language which might not be supported by the game (all languages using characters that isn't used in Japanese, latin-based languages, and Japanese subset of Chinese characters. [`SourceHanSansK.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/SourceHanSansK.json) and [`SourceHanSansSC.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/SourceHanSansSC.json) are provided as an example, which will add support on some subset of Korean characters to the game.
