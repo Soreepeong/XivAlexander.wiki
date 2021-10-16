@@ -1,10 +1,11 @@
 * [한국어로 보기 (Read this page in Korean)](https://github.com/Soreepeong/XivAlexander/wiki/%ED%8F%B0%ED%8A%B8-%EA%B5%90%EC%B2%B4-%EC%84%A4%EC%A0%95)
 
 ## Setup
-* Ensure that [modding](https://github.com/Soreepeong/XivAlexander/wiki/Modding) works.
-* Drag a file from FontConfig folder into XivAlexander control window.
+* Turn on `Modding > Enable`. For more information, refer to [modding](https://github.com/Soreepeong/XivAlexander/wiki/Modding).
+* Drag a file from `FontConfig` folder into XivAlexander control window.
   * Or, if it doesn't work, specify font preset file in `Modding > Change Font` menu.
-  * XivAlexander will generate replacement fonts on game restart, if it does not contain any errors, and all fonts and files required are present.
+  * XivAlexander will generate replacement fonts on game restart. It will ask you to install specific fonts if required.
+* `Mix.JpCn.json`, `Mix.JpKr.json`, `Mix.JpKrCn.json` requires corresponding region's game client to be installed along with the international client. Use `SourceHanSansK.json` for Korean text, and `SourceHanSansSC.json` for Chinese text, if you don't have those game clients installed.
 
 ## Customizing
 * Take a look at [here](https://github.com/Soreepeong/XivAlexander/tree/main/StaticData/FontConfig) to make your own font configuration. You can use JSON editors supporting schema files with [`fontconfig.schema.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/fontconfig.schema.json)
