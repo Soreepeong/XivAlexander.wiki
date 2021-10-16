@@ -13,7 +13,7 @@
 * 모딩에 대해서는 **[모딩 (영어)](https://github.com/Soreepeong/XivAlexander/wiki/Modding)** 항목을 참조하세요.
 * 한번에 여러 언어로 게임을 즐기려면 **[EXDF 변환 규칙](https://github.com/Soreepeong/XivAlexander/wiki/EXDF-변환-규칙)** 항목을 참조하세요.
 * 폰트를 바꾸고, 한글을 표시하려면 **[폰트 교체 설정](https://github.com/Soreepeong/XivAlexander/wiki/폰트-교체-설정)** 항목을 참조하세요.
-* 게임하면서 음악을 더 고음질로 들으려면 **[음악 음질 향상 (영어)](https://github.com/Soreepeong/XivAlexander/wiki/Improve-Music-Quality)** 항목을 참조하세요.
+* 게임하면서 음악을 더 고음질로 들으려면 **[음악 음질 향상 (영어)](https://github.com/Soreepeong/XivAlexander/wiki/Upgrade-Music-Quality)** 항목을 참조하세요.
 
 ## 기타
 * **DLL 인젝션 기술을 이용하므로 안티바이러스 프로그램에 탐지될 수 있습니다.**
