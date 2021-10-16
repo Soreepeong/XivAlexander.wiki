@@ -35,5 +35,5 @@
   * This will use a lot of CPU and may take a while. It will slow your computer down until encoding finishes, so don't try to play the game while encoding is in progress.
 
 ## Notes
-* Do **NOT** redistribute the generated `scd` files from this feature. It is in violation of copyright laws completely equally with sharing music files online.
+* Do **NOT** redistribute the generated `.scd` files from this feature. It is in violation of copyright laws completely equally with sharing music files online.
 * You can check out the encoded `.scd` files using [vgmstream](https://github.com/vgmstream/vgmstream).
