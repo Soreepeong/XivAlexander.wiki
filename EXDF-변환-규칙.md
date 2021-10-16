@@ -1,4 +1,4 @@
-* [Read this page in English (영어로 보기)](https://github.com/Soreepeong/XivAlexander/Wiki/EXDF-Transformation-Rules)
+* [Read this page in English (영어로 보기)](https://github.com/Soreepeong/XivAlexander/wiki/EXDF-Transformation-Rules)
 
 이 기능을 사용하면 한번에 두 언어로 게임을 즐길 수 있습니다.
 
