@@ -1,3 +1,5 @@
+* [한국어로 보기 (Read this page in Korean)](https://github.com/Soreepeong/XivAlexander/Wiki/EXDF-변환-규칙)
+
 This feature lets you change how the texts are displayed in game. Mostly catered for players learning languages.
 
 ## Setup
@@ -9,10 +11,11 @@ This feature lets you change how the texts are displayed in game. Mostly catered
 
 ## Example
 * Use `EnglishWithJapanese_SayQuestJapanese.json` to make most of non-UI text show up in the form of `English text (Japanese text)` for objects and `English text(newline)Japanese text` for sentences, while retaining English for UI texts. For quests requiring you to chat in `/say` channel, you will be required to type the prompted text in Japanese.
-* Use `ChineseWithEnglish_SayQuestEnglish.json` to make most of non-UI text show up in the form of `Chinese text (English text)` for objects and `Chinese text(newline)English text` for sentences, while retaining Chinese for UI texts. For quests requiring you to chat in `/say` channel, you will be required to type the prompted text in English
+* Use `ChineseWithEnglish_SayQuestEnglish.json` to make most of non-UI text show up in the form of `Chinese text (English text)` for objects and `Chinese text(newline)English text` for sentences, while retaining Chinese for UI texts. For quests requiring you to chat in `/say` channel, you will be required to type the prompted text in English.
 
 ## Notes
 * [FFXIV plugin for Advanced Combat Tracker](https://github.com/ravahn/FFXIV_ACT_Plugin) will stop combining actions done by pets(Carbuncles, Egis, and Faeries), because their names will show up in the form of `Eos (フェアリー・エオス) (Firstname Lastname)` instead of just `Eos (Firstname Lastname)`.
-* [FFLogs](https://www.fflogs.com/) may reject your battle logs, for the same reason above. Edit the log files, and remove all the extra languages, using Replace All feature in text editors. For example, replace `Eos (フェアリー・エオス)` to `Eos`, and `Selene (フェアリー・セレネ)` to `Selene`.
+    * You can use `Advanced Combat Tracker > Option > Data Correction > Combatant Rename` to fix this.
+* [FFLogs](https://www.fflogs.com/) may reject your battle logs, for the same reason above. Edit the log files, and remove all the extra languages, using Replace All feature in text editors. For example, replace `Eos (フェアリー・エオス)` to `Eos`, and `フェアリー・セレネ (Selene)` to `フェアリー・セレネ`.
 * You probably will have to set up **fonts** too, as International client does not support a lot of Chinese characters nor any Korean character. See how to do it [here](https://github.com/Soreepeong/XivAlexander/wiki/Set-up-font-replacement).
   * If you have clients of multiple regions installed, use [`Mix.JpKr.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/Mix.JpKr.json), [`Mix.JpCn.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/Mix.JpCn.json), or [`Mix.JpKrCn.json`](https://github.com/Soreepeong/XivAlexander/blob/main/StaticData/FontConfig/Mix.JpKrCn.json).
