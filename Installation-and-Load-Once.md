@@ -55,6 +55,7 @@ Remove this folder if you want to start over, or completely uninstall XivAlexand
 ### Program files folder: `%LOCALAPPDATA%\XivAlexander`
 
 * Example: `C:\Users\me\AppData\Local\XivAlexander`
+
 This folder contains XivAlexander DLL and EXE files.
 Remove this folder to uninstall XivAlexander.
 
