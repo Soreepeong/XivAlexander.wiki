@@ -12,7 +12,7 @@
     * [Monster Hunter World](https://www.amazon.co.jp/dp/B077RLLKW5/): Contains musics used in collaboration event with Monster Hunter World.
 * Decrypt the m2ts files in discs using [MakeMKV](http://www.makemkv.com/) ([free beta version license key](https://www.makemkv.com/forum2/viewtopic.php?f=5&t=1053)), [AnyDVD HD](https://www.redfox.bz/anydvdhd.html), or [Passkey for Blu-ray](https://www.dvdfab.cn/passkey-for-blu-ray.htm).
   * MP3 files obtainable from archive files in MP3DATA folder works too, but it might have different loop points, resulting in stutter on music loop.
-* You need 6GB of disk space on the disk containing your user profile.
+* You need 10GB of disk space on the disk containing your Windows user profile.
 * You need to have FFmpeg installed. Download from [FFmpeg official website](https://ffmpeg.org/download.html).
   * Click on Windows logo (the big blue button with 4 squares), and pick any of the items in the list. Both `gyan.dev` or `BtbN` works fine.
   * Download `ffmpeg-git-full.7z` or `ffmpeg-N-......-win64-gpl.zip`.
