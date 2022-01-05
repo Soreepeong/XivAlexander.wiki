@@ -170,14 +170,16 @@ Find the values.
 		** ** ** **  ** ** ** **  ** ** ** **  ** ** ** **  ** ** ** **  ** ** ** **
 ```
 
-### `S2C_EffectResult6` and `S2C_EffectResult6Basic`
+### `S2C_EffectResult5`, `S2C_EffectResult6` and `S2C_EffectResult6Basic`
+`S2C_EffectResult5` is applicable for FFXIV Version 5.xx, and `S2C_EffectResult6` and `S2C_EffectResult6Basic` are for 6.xx.
+
 * Use an action that will grant you a buff, like Protect, Bloodbath, Rampart, or Temperance.
 * If HP, MP, and duration in buff list looks correct, then it's probably it.
-* `S2C_EffectResult6(0x01e9)` is the correct opcode to refer to.
+* `S2C_EffectResult5(0x01e9)` is the correct opcode to refer to.
 
 #### Example Output
 ```
-2021-06-05 00:30:51.449	IpcTypeFinder	0000000000000E88: S2C_EffectResult6(0x01e9): relatedActionSequence=00001fe4 actorId=******** HP=70654/70654 MP=10000 shield=0
+2021-06-05 00:30:51.449	IpcTypeFinder	0000000000000E88: S2C_EffectResult5(0x01e9): relatedActionSequence=00001fe4 actorId=******** HP=70654/70654 MP=10000 shield=0
 	effectId=0750 duration=20.000000 sourceActorId=********
 	effectId=0751 duration=5.000000 sourceActorId=********
 ```
