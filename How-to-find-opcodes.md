@@ -1,13 +1,12 @@
 ## Step 1
-![Reference image](/Soreepeong/XivAlexander/blob/wiki-resources/how-to-find-opcodes/step-1.png?raw=true)
-
-* Turn off `High Latency Mitigation > Enable`.
-* Turn on `Use IPC Type Finder`.
-* Turn off `Use All IPC Message Logger`.
-* Turn off `Use Effect Application Delay Logger`.
-* Turn on `Show Logging Window`.
-* Turn on `Show Control Window`.
-* Open opcode editor using `Edit Opcode Configuration`.
+* Open XivAlexander control window.
+    * If you closed it before and can't find it, try looking for a cog(gear) icon on your taskbar's right/bottom side.
+* Turn off `Network > Latency and Timing Helper > Enable`.
+* Turn on `Network > Use IPC Type Finder`.
+* Turn off `Network > Log All IPC Message`.
+* Turn off `Network > Use Effect Application Delay Logger`.
+* Turn on `File > Show Logging Window`.
+* Open opcode editor using `Configure > Edit Opcode Configuration`.
 
 ## Step 2
 ![Reference image](/Soreepeong/XivAlexander/blob/wiki-resources/how-to-find-opcodes/step-2.png?raw=true&_=2)
@@ -171,14 +170,14 @@ Find the values.
 		** ** ** **  ** ** ** **  ** ** ** **  ** ** ** **  ** ** ** **  ** ** ** **
 ```
 
-### `S2C_AddStatusEffect`
+### `S2C_EffectResult6` and `S2C_EffectResult6Basic`
 * Use an action that will grant you a buff, like Protect, Bloodbath, Rampart, or Temperance.
 * If HP, MP, and duration in buff list looks correct, then it's probably it.
-* `S2C_AddStatusEffect(0x01e9)` is the correct opcode to refer to.
+* `S2C_EffectResult6(0x01e9)` is the correct opcode to refer to.
 
 #### Example Output
 ```
-2021-06-05 00:30:51.449	IpcTypeFinder	0000000000000E88: S2C_AddStatusEffect(0x01e9): relatedActionSequence=00001fe4 actorId=******** HP=70654/70654 MP=10000 shield=0
+2021-06-05 00:30:51.449	IpcTypeFinder	0000000000000E88: S2C_EffectResult6(0x01e9): relatedActionSequence=00001fe4 actorId=******** HP=70654/70654 MP=10000 shield=0
 	effectId=0750 duration=20.000000 sourceActorId=********
 	effectId=0751 duration=5.000000 sourceActorId=********
 ```
