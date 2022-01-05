@@ -5,6 +5,8 @@
 * **Force Exit Game**: Quits the game as quickly as possible (quits current process (the game), without going through normal shutdown procedures). Game servers will consider you still logged on for some time.
 
 ## Restart
+You can force the game language and region no matter what method you use to launch the game by using **Remember Language Settings** and **Remember Region Settings*.
+
 ### Use...
 * **DirectX 11**: decides whether to run DX9 or DX11 version of the game.
 * **XivAlexander**: decides whether to load up XivAlexander. You won't be able to turn this off if you [install](https://github.com/Soreepeong/XivAlexander/wiki/Installation) XivAlexander.
@@ -30,7 +32,7 @@ The game will run as the language selected here. The game will crash on next run
 * **Release All Connections**: Forces XivAlexander to stop processing all connections. XivAlexander will take over connections according to criteria from opcode definition files and the above options as soon as possible.
 * **Troubleshoot Remote Addresses**: By default, XivAlexander will process network data transferred through specified IP addresses and ports in json files also containing opcode information. You can override those configuration with these options, if you think the IP ranges specified in JSON files are preventing XivAlexander from taking over the connection.
 
-### High Latency Mitigation
+### Latency and Timing Helper
 Reduces the negative effects from playing with high latency (ping).
 
 When you use an action, the client will apply 500ms animation lock, which will prevent you from using next action for a short amount of time. When the server processes the request, it will give your game client instructions about the supposed duration of animation lock (usually 600ms). Ideally, you should be able to use next action 600ms after **the previous action**, but the game client will let you use next action 600ms after **server response**, meaning that you're waiting for `time taken for server response` + `animation lock time`. Ideally, XivAlexander would simply get rid of `time taken for server response` part, but the server will rarely respond immediately even on sub-1ms ping, so you are given choices on how to make `time taken for server response` exclude your ping.
@@ -75,3 +77,14 @@ Anything in this menu may not apply until game restart. You can use **Restart** 
 * **Upgrade Music Quality**: Lets you enjoy the game with background musics in higher quality. Refer to [Upgrade Music Quality](https://github.com/Soreepeong/XivAlexander/wiki/Upgrade-Music-Quality).
 * **TexTools ModPacks**: Lets you use TexTools ModPacks (\*.ttmp2/\*.ttmpl) files safely without overwriting any game data files. Refer to [Modding](https://github.com/Soreepeong/XivAlexander/wiki/Modding).
 * **Open Replacement File Directory**: Makes files plainly on filesystem appear to be inside game data file. Might be useful for testing new work in progress mods.
+
+## Configure
+* **Edit Runtime Configuration**: You can change XivAlexander settings in a text editor instead of accessing menus. Probably unnecessary.
+* **Edit Opcode Configuration**: You can change opcodes for the updated game client to enable high latency mitigation without waiting for update to XivAlexander. See [How to find opcodes](https://github.com/Soreepeong/XivAlexander/wiki/How-to-find-opcodes) to find the opcodes by yourself.
+* **Force the Game to Use More CPU Time**: Prevents the game from waiting for anything, and make it do nothing to the fullest extent. Effect is usually negligible, but it may or may not speed up stuff.
+* **Lock Framerate**: Forces the game framerate to be the specific value you want. Read [this](https://docs.google.com/document/d/13ggP7PoOs-ic6ve_Huo4A2-3Mx7ozeRPXzC7N_edgHU/edit) for why would you ever want to do that.
+    * You can also check out latest GCD drifts in this window.
+    * You can set XivAlexander to automatically adjust FPS according to change in your GCD duration.
+* **Synchronized Processing to Cooldowns and Animation Locks**: Attempts to make the game to accept action usages as soon as they become available, by reducing the time spent for rendering frames when your next cooldown becomes available.
+* **Quick Game Termination**: Forcefully quits XivAlexander and the game when you press Exit Game from the game. *Technically* it has a chance of corrupting game configuration files, but it probably will never happen.
+
