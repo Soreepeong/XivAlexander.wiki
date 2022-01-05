@@ -8,6 +8,7 @@
 
 ## Latency and Timing Helper
 This was called "High Latency Mitigation" before 1.14.8.46.
+
 * If the game has just updated, and high latency mitigation does not work, **[find opcodes](https://github.com/Soreepeong/XivAlexander/wiki/How-to-find-opcodes)**.
   * This feature will break whenever ACT FFXIV Plugin breaks, but you can replace opcodes by yourself and it will probably work.
   * Open the control window, pick `Configure` > `Edit Opcode Configuration` to apply the found opcodes.
